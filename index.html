@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OK Charitable Dental Clinic | Dr. Yash Pratap Singh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .smooth-hover { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        .glass-nav { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased selection:bg-blue-100 selection:text-blue-900">
+ 
+    <a href="https://wa.me/918317038761?text=Hello%20OK%20Charitable%20Dental%20Clinic,%20I%20want%20to%20book%20an%20appointment." target="_blank" class="fixed bottom-6 right-6 bg-[#25D366] text-white px-5 py-4 rounded-full shadow-2xl smooth-hover hover:scale-105 z-40 flex items-center gap-2 font-bold text-lg">
+        <i class="fab fa-whatsapp text-3xl"></i> Book Now
+    </a>
+
+    <nav class="glass-nav fixed w-full top-0 z-50 border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold tracking-tight text-gray-900">
+                OK Charitable <span class="text-blue-600">Dental</span>
+            </h1>
+            
+            <button id="menu-btn" class="block md:hidden text-3xl focus:outline-none text-gray-800">
+                ☰
+            </button>
+
+            <div class="hidden md:flex gap-8 font-semibold text-gray-600">
+                <a href="#home" class="hover:text-blue-600 smooth-hover">Home</a>
+                <a href="#about" class="hover:text-blue-600 smooth-hover">About Clinic</a>
+                <a href="#treatments" class="hover:text-blue-600 smooth-hover">Treatments</a>
+                <a href="#location" class="hover:text-blue-600 smooth-hover">Location</a>
+                <a href="https://wa.me/918317038761" target="_blank" class="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 smooth-hover">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <div id="mobile-menu" class="hidden fixed inset-0 bg-white z-50 flex flex-col pt-6 px-6">
+        <div class="flex justify-between items-center mb-10 border-b pb-4">
+            <h1 class="text-2xl font-extrabold text-blue-600">Menu</h1>
+            <button id="close-btn" class="text-4xl text-gray-600 focus:outline-none">×</button>
+        </div>
+        <div class="flex flex-col gap-6 text-xl font-semibold text-gray-800">
+            <a href="#home" class="mobile-link border-b pb-2">Home</a>
+            <a href="#about" class="mobile-link border-b pb-2">About Clinic</a>
+            <a href="#treatments" class="mobile-link border-b pb-2">Treatments</a>
+            <a href="#location" class="mobile-link border-b pb-2">Our Location</a>
+            <a href="https://wa.me/918317038761" target="_blank" class="mobile-link bg-blue-50 text-blue-600 p-4 rounded-xl text-center mt-4">
+                <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <header id="home" class="pt-32 pb-20 px-6 max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+        <div class="md:w-1/2 text-center md:text-left">
+            <span class="inline-block py-1 px-3 rounded-full bg-blue-100 text-blue-700 font-semibold text-sm mb-6">
+                ✨ Mathura's Premium Dental Care
+            </span>
+            <h2 class="text-5xl md:text-6xl font-extrabold text-gray-900 tracking-tight leading-tight mb-6">
+                Your Best Smile <br/> <span class="text-blue-600">Starts Here.</span>
+            </h2>
+            <p class="text-lg text-gray-500 mb-2 font-medium">
+                Dr. Yash Pratap Singh (Prosthodontist & Implantologist)
+            </p>
+            <p class="text-lg text-gray-500 mb-8 font-medium">
+                Experience completely easy and enjoyable treatments at OK Charitable Dental Clinic, Surya Nagar, Mathura.
+            </p>
+            <a href="https://wa.me/918317038761" target="_blank" class="inline-block bg-gray-900 text-white px-8 py-4 rounded-full text-lg font-bold shadow-xl smooth-hover hover:-translate-y-1 hover:bg-blue-600">
+                Book Appointment
+            </a>
+        </div>
+        <div class="md:w-1/2 w-full">
+            <div class="rounded-3xl w-full h-80 md:h-96 shadow-xl border-4 border-white overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Clinic Office" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row-reverse items-center gap-12">
+            <div class="md:w-1/2">
+                <h3 class="text-4xl font-extrabold text-gray-900 mb-6">About OK Charitable Dental Clinic</h3>
+                <p class="text-gray-600 text-lg leading-relaxed mb-4">
+                    Led by <strong>Dr. Yash Pratap Singh</strong>, a specialist Prosthodontist and Implantologist, our clinic focuses on providing the most enjoyable, comfortable, and pain-free experience for all patients. 
+                </p>
+                <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                    With our highly rated services, we ensure that every patient leaves our clinic with a beautiful, confident smile using the best and most advanced dental techniques in a thrilling and positive environment.
+                </p>
+            </div>
+            <div class="md:w-1/2 w-full">
+                <div class="rounded-3xl w-full h-96 shadow-xl border-4 border-white overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Professional Dental Care" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="treatments" class="py-20 px-6 max-w-7xl mx-auto bg-gray-50">
+        <div class="text-center mb-16">
+            <h3 class="text-4xl font-extrabold text-gray-900 mb-4">Comprehensive Dental Care</h3>
+            <p class="text-gray-500 font-medium">Everything you need for a healthy smile under one roof.</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 smooth-hover hover:shadow-lg">
+                <div class="text-4xl mb-4 text-blue-500"><i class="fas fa-tooth"></i></div>
+                <h4 class="text-2xl font-bold mb-4 text-gray-900">General & Preventive</h4>
+                <ul class="space-y-3 text-gray-600 font-medium">
+                    <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Routine Checkups & Cleaning</li>
+                    <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Cavity Fillings & Sealants</li>
+                    <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Painless Tooth Extractions</li>
+                    <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Root Canal Treatment (RCT)</li>
+                </ul>
+            </div>
+
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 smooth-hover hover:shadow-lg">
+                <div class="text-4xl mb-4 text-blue-500"><i class="fas fa-smile"></i></div>
+                <h4 class="text-2xl font-bold mb-4 text-gray-900">Orthodontics</h4>
+                <ul class="space-y-3 text-gray-600 font-medium">
+                    <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Orthodontic Consultation</li>
+                    <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Traditional & Clear Braces</li>
+                    <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Invisalign & Lingual Braces</li>
+                    <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Smile Makeovers</li>
+                </ul>
+            </div>
+
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 smooth-hover hover:shadow-lg">
+                <div class="text-4xl mb-4 text-blue-500"><i class="fas fa-star"></i></div>
+                <h4 class="text-2xl font-bold mb-4 text-gray-900">Prosthodontics & Implants</h4>
+                <ul class="space-y-3 text-gray-600 font-medium">
+                    <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Advanced Dental Implants</li>
+                    <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Veneers, Crowns & Bridges</li>
+                    <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Complete & Partial Dentures</li>
+                    <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Full Mouth Rehabilitation</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="location" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h3 class="text-4xl font-extrabold text-gray-900 mb-4">Find Our Clinic in Mathura</h3>
+            <p class="text-xl text-gray-600 mb-8 font-medium">📍 Goverdhan chauraha, near global plus hospital, Surya Nagar, Mathura, Uttar Pradesh 281004</p>
+            
+            <div class="w-full h-96 rounded-3xl overflow-hidden shadow-xl border-4 border-gray-50">
+                <iframe 
+                    src="https://maps.google.com/maps?q=OK%20CHARITABLE%20DENTAL%20CLINIC%20Mathura&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12 px-6 text-center">
+        <h2 class="text-2xl font-bold mb-6">Stay Connected</h2>
+        
+        <div class="flex justify-center gap-8 mb-8 text-3xl">
+            <a href="#" class="text-gray-400 hover:text-pink-500 smooth-hover"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-gray-400 hover:text-blue-500 smooth-hover"><i class="fab fa-facebook"></i></a>
+            <a href="https://wa.me/918317038761" target="_blank" class="text-gray-400 hover:text-green-500 smooth-hover"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        
+        <p class="text-gray-400">© 2026 OK Charitable Dental Clinic. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const closeBtn = document.getElementById('close-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        menuBtn.addEventListener('click', () => { mobileMenu.classList.remove('hidden'); });
+        closeBtn.addEventListener('click', () => { mobileMenu.classList.add('hidden'); });
+        mobileLinks.forEach(link => { link.addEventListener('click', () => { mobileMenu.classList.add('hidden'); }); });
+    </script>
+</body>
+  </html>
+  
